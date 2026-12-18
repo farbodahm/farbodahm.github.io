@@ -19,4 +19,14 @@ Note: I link to specific posts here. That doesn't necessarily mean I agree with 
 - Broken Ownership: https://blog.alexewerlof.com/p/broken-ownership
 - You build it, you own it: https://blog.alexewerlof.com/p/you-build-it-you-own-it
 - The Law of Leaky Abstractions: https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-abstractions/
+- Writing as a thinking tool: https://muratbuffalo.blogspot.com/2026/11/writing-as-thinking-tool.html
+- Book review. How to write a lot: A practical guide to productive academic writing: https://muratbuffalo.blogspot.com/2018/04/book-review-how-to-write-lot-practical.html
+- 5 Lessons at 50: https://muratbuffalo.blogspot.com/2026/06/5-lessons-at-50.html
+- Go Contributions in the LLM Era: https://go.dev/blog/llm-era
+- How I Find Problems to Solve as a Staff Engineer: https://lalitm.com/post/find-problems-staff-engineer/
+- The Life Goals of Dead People: https://thingofthings.substack.com/p/the-life-goals-of-dead-people
+- I Don't Care: https://blainsmith.com/articles/i-dont-care/
+- Software I'm Thankful For: https://blainsmith.com/articles/software-im-thankful-for/
+- Why Do You Lift?: https://blainsmith.com/articles/why-do-you-lift/
+- Side Projects: https://blainsmith.com/articles/side-projects/
 {{< /liked-posts >}}
