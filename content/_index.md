@@ -4,6 +4,8 @@ I'm Farbod, a software engineer interested in
 data storage, distributed systems and data processing systems.
 
 ## Recently
+- I host run sessions regularly in Amsterdam ([like this one](https://luma.com/kooch-netg)). Feel free to email me if you'd like to join and run together.
+- I really enjoy mentoring and host different sessions ([like this one](https://www.youtube.com/watch?v=74qB-GuLOZ8)). Feel free to message me if you think I can help.
 - I'm working on a stream processor called [Streame](https://github.com/farbodahm/streame)
 - Slowly working on ["Let's Build a Simple Database"](https://cstack.github.io/db_tutorial/) called [VeryLightSQL](https://github.com/farbodahm/verylightsql) and adding features to it like transactions, benchmarks, making it distributed, ...
 - Completed ["Build your own Redis by Codecrafters"](https://github.com/farbodahm/codecrafters-redis-go)
